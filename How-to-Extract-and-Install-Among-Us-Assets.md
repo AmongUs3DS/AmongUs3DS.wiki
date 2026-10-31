@@ -38,7 +38,7 @@ download_depot 945360 945361 8969023746453332691
 
 The 3DS expects specific folder names and cannot read filenames with spaces.
 
-1. Open your `temp` folder. You should see folders named `Sprite` and `AudioClip` (or similar depending on the AssetStudio version).
+1. Open your `assets` folder. You should see folders named `Sprite` and `AudioClip` (or similar depending on the AssetStudio version).
 2. Click the address bar at the top of the File Explorer window, type `powershell`, and press Enter.
 3. Copy and paste the following command into the blue window and press Enter:
 ```powershell
