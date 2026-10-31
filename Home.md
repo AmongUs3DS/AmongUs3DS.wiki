@@ -1,0 +1,1 @@
+Welcome to the Among Us: 3DS Edition wiki!
